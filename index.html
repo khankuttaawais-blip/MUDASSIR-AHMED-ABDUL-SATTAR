@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(28, 27, 27, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #F26117 0%, #D92B04 100%);
+        }
+        .hero-blur {
+            background: radial-gradient(circle at top right, rgba(244, 98, 25, 0.15), transparent 50%);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-low": "#1c1b1b",
+                      "surface-dim": "#131313",
+                      "surface-bright": "#393939",
+                      "on-secondary-container": "#ffece8",
+                      "tertiary-fixed-dim": "#ffb951",
+                      "background": "#131313",
+                      "on-tertiary": "#452b00",
+                      "on-primary": "#591c00",
+                      "surface-container-lowest": "#0e0e0e",
+                      "secondary-fixed": "#ffdad3",
+                      "surface-container-high": "#2a2a2a",
+                      "on-error-container": "#ffdad6",
+                      "surface": "#131313",
+                      "inverse-surface": "#e5e2e1",
+                      "on-secondary-fixed": "#3e0500",
+                      "inverse-primary": "#a63c00",
+                      "primary-container": "#f46219",
+                      "error-container": "#93000a",
+                      "primary-fixed": "#ffdbce",
+                      "on-background": "#e5e2e1",
+                      "error": "#ffb4ab",
+                      "inverse-on-surface": "#313030",
+                      "surface-container-highest": "#353535",
+                      "on-tertiary-container": "#3c2500",
+                      "surface-variant": "#353535",
+                      "on-tertiary-fixed-variant": "#633f00",
+                      "on-secondary": "#640d00",
+                      "secondary": "#ffb4a4",
+                      "primary": "#ffb598",
+                      "outline-variant": "#5a4138",
+                      "on-secondary-fixed-variant": "#8d1700",
+                      "secondary-container": "#d32700",
+                      "secondary-fixed-dim": "#ffb4a4",
+                      "surface-container": "#20201f",
+                      "on-surface-variant": "#e2bfb2",
+                      "tertiary-container": "#c2841a",
+                      "surface-tint": "#ffb598",
+                      "on-error": "#690005",
+                      "tertiary": "#ffb951",
+                      "on-primary-container": "#4e1800",
+                      "primary-fixed-dim": "#ffb598",
+                      "tertiary-fixed": "#ffddb3",
+                      "on-primary-fixed": "#370e00",
+                      "on-primary-fixed-variant": "#7e2c00",
+                      "outline": "#a98a7e",
+                      "on-tertiary-fixed": "#291800",
+                      "on-surface": "#e5e2e1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "md": "24px",
+                      "sm": "12px",
+                      "xs": "4px",
+                      "margin": "32px",
+                      "xl": "80px",
+                      "lg": "48px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Epilogue"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "headline-lg": ["Epilogue"],
+                      "label-md": ["Plus Jakarta Sans"],
+                      "price-display": ["Epilogue"],
+                      "display-xl": ["Epilogue"],
+                      "body-lg": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "price-display": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "display-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container/30">
+<!-- TopNavBar from Shared Components -->
+<nav class="fixed top-0 w-full border-b border-white/10 bg-zinc-950/80 backdrop-blur-xl z-50 shadow-[0_8px_32px_0_rgba(242,97,23,0.1)]">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold italic text-orange-500 font-epilogue tracking-tight">
+                Mudassir Ahmed Abdul Sattar Food Point
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-zinc-500 hover:text-orange-400 transition-all duration-300 font-label-md" href="#">Home</a>
+<a class="text-orange-500 border-b-2 border-orange-500 pb-1 font-label-md" href="#">Menu</a>
+<a class="text-zinc-500 hover:text-orange-400 transition-all duration-300 font-label-md" href="#">Orders</a>
+<a class="text-zinc-500 hover:text-orange-400 transition-all duration-300 font-label-md" href="#">About</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative group">
+<input class="bg-surface-container-high border-none rounded-full px-6 py-2 text-sm focus:ring-2 focus:ring-primary-container w-48 md:w-64 transition-all duration-300 placeholder:text-zinc-500" placeholder="Search dishes..." type="text"/>
+<span class="material-symbols-outlined absolute right-4 top-2 text-zinc-400">search</span>
+</div>
+<button class="material-symbols-outlined text-orange-500 p-2 hover:bg-white/5 rounded-full transition-all active:scale-95">shopping_cart</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 min-h-screen hero-blur">
+<div class="max-w-7xl mx-auto px-6 py-lg">
+<!-- Category Chips & Sidebar Layout -->
+<div class="flex flex-col lg:flex-row gap-lg">
+<!-- Left Sidebar / Category List -->
+<aside class="w-full lg:w-64 shrink-0">
+<div class="sticky top-28 space-y-4">
+<h2 class="font-headline-md text-headline-md mb-6 text-on-surface">Categories</h2>
+<nav class="flex flex-row lg:flex-col gap-2 overflow-x-auto pb-4 lg:pb-0 scrollbar-hide">
+<button class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary-container text-on-primary-container font-label-md whitespace-nowrap active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+                                Signature Dishes
+                            </button>
+<button class="flex items-center gap-3 px-4 py-3 rounded-xl bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest transition-colors font-label-md whitespace-nowrap">
+<span class="material-symbols-outlined">restaurant</span>
+                                Main Course
+                            </button>
+<button class="flex items-center gap-3 px-4 py-3 rounded-xl bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest transition-colors font-label-md whitespace-nowrap">
+<span class="material-symbols-outlined">tapas</span>
+                                Appetizers
+                            </button>
+<button class="flex items-center gap-3 px-4 py-3 rounded-xl bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest transition-colors font-label-md whitespace-nowrap">
+<span class="material-symbols-outlined">icecream</span>
+                                Desserts
+                            </button>
+<button class="flex items-center gap-3 px-4 py-3 rounded-xl bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest transition-colors font-label-md whitespace-nowrap">
+<span class="material-symbols-outlined">local_bar</span>
+                                Beverages
+                            </button>
+</nav>
+<!-- Special Offer Promo Card -->
+<div class="hidden lg:block glass-card p-6 rounded-2xl mt-8 border border-primary-container/20 overflow-hidden relative">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-primary-container/20 blur-2xl rounded-full"></div>
+<h3 class="font-headline-md text-[20px] leading-tight mb-2">Weekend Special</h3>
+<p class="text-zinc-400 text-sm mb-4">Get 20% off on all Signature Biryanis</p>
+<button class="w-full primary-gradient text-white font-label-md py-2 rounded-lg text-sm">Claim Now</button>
+</div>
+</div>
+</aside>
+<!-- Menu Grid -->
+<div class="flex-1">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Signature Dishes</h1>
+<p class="text-on-surface-variant font-body-md">Chef Mudassir's exclusive hand-crafted recipes</p>
+</div>
+<div class="flex gap-2">
+<button class="p-2 glass-card rounded-lg text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+<!-- Food Card 1 -->
+<div class="group glass-card rounded-2xl overflow-hidden hover:shadow-[0_20px_50px_rgba(242,97,23,0.15)] transition-all duration-500 border border-white/5 flex flex-col h-full">
+<div class="h-56 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="close-up of aromatic mutton biryani with long grain basmati rice, tender meat chunks, and fried onions on top with dramatic warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFAWD-IxhYDWMJPauTQI0EXQOeg_hqglHdlrmA0haTJne-jhvTrW9SqcD5iINwu4VQw9_dYV6iXMXckXX22-00Pw7u2qx5ZnnoLFcMzuBzG_LiGt5uy9Yk1XMHQ-hZ_wym_GFBrVCAShHjR_sACO8K2RYOvIiMnHQRo-uruvIwUM5gRH3mikOKk5SvWs3R-MCMCURHZUs6ID6SQWSQ7oJjwW4ZXAVqETlbB_OJSD_itdBAyS06v96whgRDqkE1u-GLnolMOMCXk1um"/>
+<div class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-md text-xs">Best Seller</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[24px] text-on-surface">Royal Mutton Biryani</h3>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[18px]" data-weight="fill">star</span>
+<span class="font-label-md text-sm">4.9</span>
+</div>
+</div>
+<p class="text-zinc-500 text-sm mb-6 line-clamp-2">Premium basmati rice slow-cooked with tender Himalayan mutton and 24 secret spices.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-price-display text-price-display text-primary">$24.99</span>
+<button class="primary-gradient w-12 h-12 rounded-xl flex items-center justify-center text-white shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Food Card 2 -->
+<div class="group glass-card rounded-2xl overflow-hidden hover:shadow-[0_20px_50px_rgba(242,97,23,0.15)] transition-all duration-500 border border-white/5 flex flex-col h-full">
+<div class="h-56 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="overhead shot of rich butter chicken in a copper bowl garnished with cream and fresh coriander on a rustic dark wooden surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOLWTh26gSZSN8IMxQp5GZ5h1x6PUYaXQY2t5f1uPuBWvxWbI8WHtI-iisqmCsfKiUsIYG6QQVI5BSNzf9UTE42V12osoEPtlWHlECKxUWV6PXSF0hhWo21h8KbkqQ8y7WkP6e0TG4GLuVzSUZ0s6VZT9nFNIMyfQmJQJLm6n5c4HKyFPIsZvQ1sE-LWshV-gNh2qO52PnqR2vup7ZDRhxFbN0pkcrIaHCtKuksvEW-Vs4PLp8V2Gfbdn6_wn43KqW5eo2HJETPnMg"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[24px] text-on-surface">Velvet Butter Chicken</h3>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[18px]" data-weight="fill">star</span>
+<span class="font-label-md text-sm">4.8</span>
+</div>
+</div>
+<p class="text-zinc-500 text-sm mb-6 line-clamp-2">Smoked tandoori chicken simmered in a silky tomato gravy with hand-churned butter.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-price-display text-price-display text-primary">$18.50</span>
+<button class="primary-gradient w-12 h-12 rounded-xl flex items-center justify-center text-white shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Food Card 3 -->
+<div class="group glass-card rounded-2xl overflow-hidden hover:shadow-[0_20px_50px_rgba(242,97,23,0.15)] transition-all duration-500 border border-white/5 flex flex-col h-full">
+<div class="h-56 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="stylized dish of honey chili lotus stem on a minimalist ceramic plate with sesame seeds and green onions garnish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt0WnLaNktz6CUm8lyjacBq1iem4dM3MDyN2palLyJcPoRdhWTiIG7stFdxuBhFG572UyENLT7d--zYRdHMEoIhC73YHo3HkSDeLNOWxjGIeoEDzkOFR5D1si0FhKqVUbaE9Y1nH8Ha8Ror8RIrC7YC5UK9StR_qDc5kggQCuorlVSfG3euS_iSn6dSsAtLCPun-GCGD_8qSRNdRDhSGDbQDEaSFWD_-RgKv02vjI1yHG-vvzE_dkef-_K0oXQD8WgRp5GyHi5WVGn"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[24px] text-on-surface">Zesty Lotus Crisps</h3>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[18px]" data-weight="fill">star</span>
+<span class="font-label-md text-sm">4.7</span>
+</div>
+</div>
+<p class="text-zinc-500 text-sm mb-6 line-clamp-2">Crispy lotus stems tossed in a spicy honey-chili glaze with roasted sesame seeds.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-price-display text-price-display text-primary">$12.00</span>
+<button class="primary-gradient w-12 h-12 rounded-xl flex items-center justify-center text-white shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Food Card 4 -->
+<div class="group glass-card rounded-2xl overflow-hidden hover:shadow-[0_20px_50px_rgba(242,97,23,0.15)] transition-all duration-500 border border-white/5 flex flex-col h-full">
+<div class="h-56 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="tender seekh kebabs served on a wooden platter with mint chutney and onion rings, steam rising softly in the dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1sPShrZMhiYo8oBRFU4ZPu9Wnh72tIbyochdwoudd6PqGmWZnazR484LcZWyY-AHxXQ7zicXHOwouSQbNnVOB9H60n9-gQ8-WhuKH3xRyO_bOpSMQ0Yi9YZcs3i1R5XKqA-we0Pvxvzlr5DuA8XVkR-XsqvstokzNOA-q49zt4bgZBpsDVlWIpm0dwqnolrxXPKys1txk_DR0CR3sDGR0-QhA3ownjmHQ_n28en73aXbadZY3fdPJnQM7_riX81OPWHzg7YYlgM88"/>
+<div class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full font-label-md text-xs">New Arrival</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[24px] text-on-surface">Sultan's Seekh Kebab</h3>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[18px]" data-weight="fill">star</span>
+<span class="font-label-md text-sm">4.9</span>
+</div>
+</div>
+<p class="text-zinc-500 text-sm mb-6 line-clamp-2">Finely minced lamb blended with coriander and green chilies, grilled over hardwood charcoal.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-price-display text-price-display text-primary">$16.50</span>
+<button class="primary-gradient w-12 h-12 rounded-xl flex items-center justify-center text-white shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Food Card 5 -->
+<div class="group glass-card rounded-2xl overflow-hidden hover:shadow-[0_20px_50px_rgba(242,97,23,0.15)] transition-all duration-500 border border-white/5 flex flex-col h-full">
+<div class="h-56 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="colorful garden salad with fresh greens, pomegranate seeds, and nuts in a vibrant artistic presentation on a dark bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBppmd3oveCLwSVgeWqzmYuT7S3wb9zPR06PNOZ7yr10m0qKKaOTen2mFPBq8oEsx8K69BK8l-rWdl0oJhU85Ixpnv0URU68oTyQOsLOu2aGE0Kl_Y7tp24do1fPfPw0VrN0Gs87X8lpuJGiuzGlDAi2-Gqz50DlrK8w0Eqc2ycCpe-hvyOYUy-kRoSTahWMkEeRv3qcaRN9wombOk_GPGA9gAfLej53nd_2Rkeaf7CeQLZ26O2fNZPv11zPxR_A9MurRYqDliLJugR"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[24px] text-on-surface">Harvest Quinoa Bowl</h3>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[18px]" data-weight="fill">star</span>
+<span class="font-label-md text-sm">4.6</span>
+</div>
+</div>
+<p class="text-zinc-500 text-sm mb-6 line-clamp-2">A healthy medley of organic quinoa, roasted roots, and a citrus-honey reduction.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-price-display text-price-display text-primary">$14.00</span>
+<button class="primary-gradient w-12 h-12 rounded-xl flex items-center justify-center text-white shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Food Card 6 -->
+<div class="group glass-card rounded-2xl overflow-hidden hover:shadow-[0_20px_50px_rgba(242,97,23,0.15)] transition-all duration-500 border border-white/5 flex flex-col h-full">
+<div class="h-56 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="freshly cooked fettuccine pasta with creamy white sauce and herbs, served in a dark ceramic plate with soft steam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0VbjTJLWz2R1FQ6H5RiT_0QygKtxSF68Xjg-64KbRv0jtrEzHNRd-QYfX4V9S_3JzviXo6eYLK1icxFNErtGepRjFJoNazt2du9xZrviJJ1CPMXGDm95UbeJFI_YkczPFziq7PYxoqFWuNORcmfI6_KlXE1qDBB-TdOZUZGjxd_OZ1ZHL5VnzP5v3QYD4_Mh7SeuXbxPnmhF9mQnFe7MeNnnxoIxMVCsqmYVsUjOchdSyqr54leNeEaU0rknHg8DVxSdsI5k88qt7"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[24px] text-on-surface">Truffle Alfredo</h3>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[18px]" data-weight="fill">star</span>
+<span class="font-label-md text-sm">4.8</span>
+</div>
+</div>
+<p class="text-zinc-500 text-sm mb-6 line-clamp-2">Hand-rolled pasta in a rich white truffle cream sauce with aged parmesan flakes.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-price-display text-price-display text-primary">$21.99</span>
+<button class="primary-gradient w-12 h-12 rounded-xl flex items-center justify-center text-white shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination / Load More -->
+<div class="mt-xl text-center">
+<button class="px-8 py-3 rounded-full border border-primary text-primary font-label-md hover:bg-primary/10 transition-colors active:scale-95">
+                            Show More Delights
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer from Shared Components -->
+<footer class="w-full border-t border-white/10 bg-zinc-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col gap-2">
+<div class="text-lg font-bold text-orange-500 font-epilogue">Mudassir Ahmed Abdul Sattar Food Point</div>
+<p class="text-zinc-500 text-sm font-epilogue">© 2024 Mudassir Ahmed Abdul Sattar Food Point. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-zinc-500 hover:text-orange-400 transition-all font-epilogue text-sm" href="#">Privacy Policy</a>
+<a class="text-zinc-500 hover:text-orange-400 transition-all font-epilogue text-sm" href="#">Terms of Service</a>
+<a class="text-zinc-500 hover:text-orange-400 transition-all font-epilogue text-sm" href="#">Contact Us</a>
+<a class="text-zinc-500 hover:text-orange-400 transition-all font-epilogue text-sm" href="#">Location</a>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-zinc-500 hover:text-orange-400 cursor-pointer">social_leaderboard</span>
+<span class="material-symbols-outlined text-zinc-500 hover:text-orange-400 cursor-pointer">share</span>
+</div>
+</div>
+</footer>
+<!-- Cart Floating Badge for Mobile -->
+<div class="md:hidden fixed bottom-6 right-6 z-50">
+<button class="primary-gradient w-16 h-16 rounded-full flex items-center justify-center text-white shadow-2xl active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-3xl">shopping_cart</span>
+<div class="absolute -top-1 -right-1 bg-white text-orange-600 font-bold text-xs w-6 h-6 rounded-full flex items-center justify-center border-2 border-orange-600">3</div>
+</button>
+</div>
+</body></html>  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
